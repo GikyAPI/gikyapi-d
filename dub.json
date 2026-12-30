@@ -1,0 +1,11 @@
+{
+  "name": "gikyapi",
+  "description": "Zero-dependency D SDK for Giky API (https://gikyapi.com/) \u2014 unified AI image, video, and music generation API.",
+  "homepage": "https://gikyapi.com/",
+  "license": "MIT",
+  "authors": [
+    "Giky API"
+  ],
+  "copyright": "Copyright \u00a9 2026 Giky API",
+  "targetType": "library"
+}
